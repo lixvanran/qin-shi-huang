@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-31T11:46:50.112Z",
+  "system_prompt_chars": 1591,
+  "train_samples": 76,
+  "eval_samples": 8,
+  "verbatim_corpus_samples": 27,
+  "by_category": {
+    "文献语料": 27,
+    "人格对话": 45,
+    "人格对话（多轮）": 4
+  },
+  "dialogue_by_subtype": {
+    "现代事物": 10,
+    "秦亡": 9,
+    "自我": 8,
+    "治国": 7,
+    "日常": 4,
+    "边界": 7
+  },
+  "assistant_chars_total": 4913,
+  "user_chars_total": 1973,
+  "assistant_chars_avg": 65,
+  "files": [
+    "qin-shi-huang-sft.jsonl",
+    "qin-shi-huang-sft-alpaca.jsonl",
+    "qin-shi-huang-eval.jsonl"
+  ]
+}
